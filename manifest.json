@@ -1,0 +1,15 @@
+{
+  "name": "Cumpleaños de Aranza 🍓",
+  "short_name": "Aranza 🍓",
+  "start_url": "invitacion_aranza.html",
+  "display": "standalone",
+  "background_color": "#fff5f8",
+  "theme_color": "#ff4da6",
+  "icons": [
+    {
+      "src": "icono.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
